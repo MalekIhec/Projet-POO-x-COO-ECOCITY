@@ -1,5 +1,5 @@
 # Projet ECOCITY : GreenBlock
-Simulateur interactif de quartier durable (Java 21, JavaFX, Maven)
+Simulateur interactif de quartier durable (Java 25, JavaFX, Maven)
 
 ## Équipe
 Malek Magroun 
